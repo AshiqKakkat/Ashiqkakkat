@@ -1,0 +1,8 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="160" viewBox="0 0 400 160">
+  <rect x="1" y="1" width="398" height="158" rx="10" fill="#17221B" stroke="#334238"/>
+  <text x="24" y="32" font-family="monospace" font-size="16" fill="#C5FA73">02 / EXPERIENCE</text>
+  <text x="24" y="84" font-family="Arial,sans-serif" font-size="36" font-weight="900" fill="#F1F5ED">PORTFOLIO</text>
+  <text x="24" y="123" font-family="Arial,sans-serif" font-size="21" fill="#AAB9AE">Explore my work</text>
+  <text x="370" y="40" text-anchor="end" font-size="30" fill="#C5FA73">↗</text>
+</svg>
