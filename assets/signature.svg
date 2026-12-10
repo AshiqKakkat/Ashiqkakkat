@@ -1,0 +1,12 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210">
+  <rect width="1200" height="210" rx="16" fill="#0D1513"/>
+  <path d="M48 24H1152" stroke="#334238"/>
+
+  <g text-anchor="middle">
+    <text x="600" y="100" font-family="Arial,sans-serif" font-size="70" font-weight="900" fill="#C5FA73">AK.</text>
+    <text x="600" y="134" font-family="monospace" font-size="18" letter-spacing="5" fill="#F1F5ED">DIGITAL WORKSHOP</text>
+    <text x="600" y="166" font-family="monospace" font-size="14" letter-spacing="2" fill="#AAB9AE">INDEPENDENT THINKING. PURPOSEFUL ENGINEERING.</text>
+    <text x="600" y="192" font-family="monospace" font-size="12" letter-spacing="2" fill="#AAB9AE">EST. 2024 / KERALA, INDIA</text>
+  </g>
+</svg>
