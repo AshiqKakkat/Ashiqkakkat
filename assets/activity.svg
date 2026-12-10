@@ -1,0 +1,41 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="410" viewBox="0 0 1200 410">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#26352D" stroke-width=".6"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="410" rx="16" fill="#0D1513"/>
+  <rect width="1200" height="410" rx="16" fill="url(#grid)" opacity=".55"/>
+
+  <text x="48" y="42" fill="#C5FA73" font-family="monospace" font-size="16" letter-spacing="3">06 / THE DIGITAL FOOTPRINT</text>
+
+  <path d="M48 65H1152" stroke="#334238"/>
+
+  <text x="45" y="126" font-family="Arial,sans-serif" font-size="58" font-weight="900" fill="#F1F5ED">Consistency over noise.</text>
+
+  <rect x="48" y="170" width="1104" height="174" rx="10" fill="#17221B" stroke="#334238"/>
+
+  <circle cx="76" cy="202" r="6" fill="#C5FA73">
+    <animate attributeName="opacity" values="1;.15;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+
+  <text x="94" y="208" font-family="monospace" font-size="17" letter-spacing="2" fill="#C5FA73">GITHUB / LIVE PROFILE</text>
+
+  <text x="72" y="263" font-family="Arial,sans-serif" font-size="35" font-weight="bold" fill="#F1F5ED">Explore my contribution history.</text>
+
+  <text x="72" y="301" font-family="Arial,sans-serif" font-size="22" fill="#AAB9AE">Repositories, commits and native GitHub statistics.</text>
+
+  <path d="M985 278H1010L1030 230L1050 304L1070 250H1105" fill="none" stroke="#C5FA73" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <circle cx="1105" cy="250" r="5" fill="#C5FA73">
+    <animate attributeName="opacity" values="1;.15;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+
+  <path d="M48 365H1152" stroke="#334238"/>
+
+  <text x="48" y="390" font-family="monospace" font-size="14" fill="#AAB9AE">EVERY COMMIT IS A STEP FORWARD.</text>
+
+  <text x="1152" y="390" text-anchor="end" font-family="monospace" font-size="16" fill="#C5FA73">VIEW LIVE ACTIVITY ↗</text>
+</svg>
