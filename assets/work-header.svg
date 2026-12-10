@@ -1,0 +1,20 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="195" viewBox="0 0 1200 195">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#26352D" stroke-width=".6" fill="none"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="195" rx="16" fill="#0D1513"/>
+  <rect width="1200" height="195" rx="16" fill="url(#grid)" opacity=".55"/>
+
+  <text x="48" y="42" fill="#C5FA73" font-family="monospace" font-size="16" letter-spacing="3">04 / SELECTED WORK</text>
+  <text x="1152" y="42" text-anchor="end" fill="#AAB9AE" font-family="monospace" font-size="14">PROJECT INDEX / 001—005</text>
+
+  <path d="M48 65H1152" stroke="#334238"/>
+
+  <text x="45" y="131" fill="#F1F5ED" font-family="Arial,sans-serif" font-size="64" font-weight="900">Built with <tspan fill="#C5FA73">intent.</tspan></text>
+
+  <text x="48" y="170" fill="#AAB9AE" font-family="monospace" font-size="20">Selected projects across commerce and digital experiences.</text>
+</svg>
