@@ -1,0 +1,59 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#26352D" stroke-width=".5"/>
+    </pattern>
+
+    <radialGradient id="glow">
+      <stop offset="0%" stop-color="#C5FA73" stop-opacity=".12"/>
+      <stop offset="100%" stop-color="#0D1513" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="350" rx="16" fill="#0D1513"/>
+  <rect width="1200" height="350" rx="16" fill="url(#grid)" opacity=".6"/>
+
+  <circle cx="990" cy="175" r="170" fill="url(#glow)"/>
+
+  <circle cx="54" cy="42" r="5" fill="#C5FA73">
+    <animate attributeName="opacity" values="1;.2;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+
+  <text x="72" y="47" font-family="monospace" font-size="13" letter-spacing="3" fill="#C5FA73">
+    07 / OPEN FOR COLLABORATION
+  </text>
+
+  <path d="M48 68H1152" stroke="#334238"/>
+
+  <g font-family="Arial,sans-serif" font-size="76" font-weight="900" letter-spacing="-4">
+    <text x="43" y="151" fill="#F1F5ED">Have an idea?</text>
+    <text x="43" y="235" fill="#C5FA73">Let's make it real.</text>
+  </g>
+
+  <text x="49" y="273" font-family="monospace" font-size="15" fill="#AAB9AE">
+    Good engineering starts with a conversation.
+  </text>
+
+  <g transform="translate(1020 174)">
+    <circle r="98" stroke="#334238" fill="none"/>
+    <circle r="82" stroke="#78964F" fill="none" stroke-dasharray="3 8">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="62" fill="#17221B" stroke="#C5FA73"/>
+
+    <path d="M-22 22L22-22M-10-22H22V10" stroke="#C5FA73" stroke-width="6" stroke-linecap="round" fill="none">
+      <animateTransform attributeName="transform" type="translate" values="-4 4;4 -4;-4 4" dur="3s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <path d="M48 300H1152" stroke="#334238"/>
+
+  <text x="48" y="329" fill="#C5FA73" font-family="Arial,sans-serif" font-size="23" font-weight="bold">
+    AK.
+  </text>
+
+  <text x="1152" y="326" text-anchor="end" fill="#AAB9AE" font-family="monospace" font-size="12" letter-spacing="2">
+    DESIGNED WITH INTENT.
+  </text>
+</svg>
