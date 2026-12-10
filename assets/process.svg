@@ -1,0 +1,64 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="435" viewBox="0 0 1200 435">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#26352D" stroke-width=".6"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="435" rx="16" fill="#0D1513"/>
+  <rect width="1200" height="435" rx="16" fill="url(#grid)" opacity=".55"/>
+
+  <text x="48" y="42" font-family="monospace" font-size="15" letter-spacing="3" fill="#C5FA73">03 / FROM IDEA TO IMPACT</text>
+  <path d="M48 65H1152" stroke="#334238"/>
+
+  <text x="45" y="126" font-family="Arial,sans-serif" font-size="55" font-weight="900" fill="#F1F5ED">Complexity in. Simplicity out.</text>
+  <text x="48" y="164" font-family="monospace" font-size="21" fill="#AAB9AE">A system for turning ideas into meaningful software.</text>
+
+  <path d="M100 273H1100" fill="none" stroke="#C5FA73" stroke-width="2" stroke-dasharray="6 8">
+    <animate attributeName="stroke-dashoffset" from="28" to="0" dur="2s" repeatCount="indefinite"/>
+  </path>
+
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+
+    <g transform="translate(48 220)">
+      <rect width="204" height="106" rx="8" fill="#C5FA73"/>
+      <text x="20" y="26" font-size="15" fill="#0D1513">01</text>
+      <text x="102" y="62" font-size="24" font-weight="bold" fill="#0D1513">DISCOVER</text>
+      <text x="102" y="88" font-size="18" fill="#0D1513">Understand</text>
+    </g>
+
+    <g transform="translate(273 220)">
+      <rect width="204" height="106" rx="8" fill="#17221B" stroke="#78964F"/>
+      <text x="20" y="26" font-size="15" fill="#C5FA73">02</text>
+      <text x="102" y="62" font-size="24" font-weight="bold" fill="#F1F5ED">ARCHITECT</text>
+      <text x="102" y="88" font-size="18" fill="#AAB9AE">Design</text>
+    </g>
+
+    <g transform="translate(498 220)">
+      <rect width="204" height="106" rx="8" fill="#17221B" stroke="#78964F"/>
+      <text x="20" y="26" font-size="15" fill="#C5FA73">03</text>
+      <text x="102" y="62" font-size="24" font-weight="bold" fill="#F1F5ED">DEVELOP</text>
+      <text x="102" y="88" font-size="18" fill="#AAB9AE">Engineer</text>
+    </g>
+
+    <g transform="translate(723 220)">
+      <rect width="204" height="106" rx="8" fill="#17221B" stroke="#78964F"/>
+      <text x="20" y="26" font-size="15" fill="#C5FA73">04</text>
+      <text x="102" y="62" font-size="24" font-weight="bold" fill="#F1F5ED">REFINE</text>
+      <text x="102" y="88" font-size="18" fill="#AAB9AE">Optimize</text>
+    </g>
+
+    <g transform="translate(948 220)">
+      <rect width="204" height="106" rx="8" fill="#C5FA73"/>
+      <text x="20" y="26" font-size="15" fill="#0D1513">05</text>
+      <text x="102" y="62" font-size="24" font-weight="bold" fill="#0D1513">SHIP</text>
+      <text x="102" y="88" font-size="18" fill="#0D1513">Deliver</text>
+    </g>
+
+  </g>
+
+  <path d="M48 365H1152" stroke="#334238"/>
+
+  <text x="48" y="400" font-family="monospace" font-size="18" letter-spacing="1" fill="#C5FA73">ARCHITECTURE / EXPERIENCE / PERFORMANCE / ITERATION</text>
+</svg>
