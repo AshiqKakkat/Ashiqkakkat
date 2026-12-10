@@ -1,0 +1,29 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230">
+  <rect width="1200" height="230" rx="16" fill="#0D1513"/>
+
+  <text x="48" y="40" font-family="monospace" font-size="16" fill="#C5FA73" letter-spacing="3">THE ENGINEERING MINDSET</text>
+
+  <g font-family="Arial,sans-serif">
+    <g transform="translate(48 64)">
+      <rect width="352" height="136" rx="8" fill="#17221B" stroke="#334238"/>
+      <text x="20" y="28" fill="#C5FA73" font-size="16">01 / MINDSET</text>
+      <text x="20" y="80" fill="#F1F5ED" font-size="42" font-weight="bold">Think.</text>
+      <text x="20" y="112" fill="#AAB9AE" font-size="20">Understand the problem.</text>
+    </g>
+
+    <g transform="translate(424 64)">
+      <rect width="352" height="136" rx="8" fill="#17221B" stroke="#334238"/>
+      <text x="20" y="28" fill="#C5FA73" font-size="16">02 / EXECUTION</text>
+      <text x="20" y="80" fill="#F1F5ED" font-size="42" font-weight="bold">Build.</text>
+      <text x="20" y="112" fill="#AAB9AE" font-size="20">Engineer with purpose.</text>
+    </g>
+
+    <g transform="translate(800 64)">
+      <rect width="352" height="136" rx="8" fill="#17221B" stroke="#334238"/>
+      <text x="20" y="28" fill="#C5FA73" font-size="16">03 / EVOLUTION</text>
+      <text x="20" y="80" fill="#F1F5ED" font-size="42" font-weight="bold">Refine.</text>
+      <text x="20" y="112" fill="#AAB9AE" font-size="20">Improve every detail.</text>
+    </g>
+  </g>
+</svg>
