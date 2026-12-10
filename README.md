@@ -1,97 +1,304 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=35&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=Hi+%F0%9F%91%8B+I'm+Ashiq+Kakkat;Full+Stack+Developer" alt="Typing SVG" />
-</h1>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Passionate%20Developer-Building%20Web%20Magic-00D9FF?style=flat-square" />
-  <img src="https://img.shields.io/badge/Open%20to-Collaborations-FF006E?style=flat-square" />
-  <img src="https://img.shields.io/badge/Ask%20me%20about-MERN%20Stack-8338EC?style=flat-square" />
-</p>
-
----
-
-<h2 align="center">🛠️ Tech Stack</h2>
-
-<div align="center">
-  <p>
-    <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-    <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-    <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
-    <img src="https://img.shields.io/badge/MongoDB-13AA52?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  </p>
-  <p>
-    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-    <img src="https://img.shields.io/badge/HTML5-E34C26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-    <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-    <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-  </p>
-  <p>
-    <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" />
-    <img src="https://img.shields.io/badge/Shopify-96C449?style=for-the-badge&logo=shopify&logoColor=white" alt="Shopify" />
-    <img src="https://img.shields.io/badge/REST_API-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="REST API" />
-    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  </p>
-</div>
-
----
-
-<h2 align="center">📊 GitHub Analytics</h2>
-
-<div align="center">
-  <!-- <img height="180em" src="https://github-readme-stats.vercel.app/api?username=AshiqKakkat&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub Stats" /> -->
-  <img src="https://github-readme-stats.vercel.app/api?username=AshiqKakkat&show_icons=true" alt="GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs?username=AshiqKakkat&layout=compact&theme=tokyonight" alt="Top Languages" />
-</div>
-
----
-
-<h2 align="center">🎯 Featured Projects</h2>
 
 <div align="center">
 
-| Project | Description | Tech Stack |
-|---------|-------------|-----------|
-| **[Full Stack E-commerce App](https://github.com/yourusername/project1)** | MERN stack application with payment integration and admin panel | React, Node.js, MongoDB, Express |
-| **[WordPress Custom Theme](https://github.com/yourusername/project2)** | Fully responsive WordPress theme with custom functionality | WordPress, HTML5, CSS3, JavaScript |
-| **[Shopify Store](https://github.com/yourusername/project3)** | E-commerce store with custom features and optimizations | Shopify, Liquid, JavaScript |
-| **[Responsive Website](https://github.com/yourusername/project4)** | Modern responsive website with smooth animations | HTML5, CSS3, Bootstrap, JavaScript |
+<img src="./assets/hero.svg" width="100%" alt="Ashiq Kakkat — Digital Workshop"/>
+
+<br/>
+
+<a href="#about">ABOUT</a> &nbsp; / &nbsp;
+<a href="#expertise">EXPERTISE</a> &nbsp; / &nbsp;
+<a href="#selected-work">WORK</a> &nbsp; / &nbsp;
+<a href="#activity">ACTIVITY</a> &nbsp; / &nbsp;
+<a href="#connect">CONTACT</a>
+
+<br/><br/>
+
+[![Portfolio](https://img.shields.io/badge/EXPLORE_PORTFOLIO-C5FA73?style=for-the-badge&logo=vercel&logoColor=0D1513)](https://ashiq-kakkat.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LET'S_CONNECT-17221B?style=for-the-badge&logo=linkedin&logoColor=C5FA73)](https://www.linkedin.com/in/ashiq-kakkat/)
 
 </div>
 
 ---
 
-<h2 align="center">📈 Contribution Stats</h2>
+<sub>01 / THE ENGINEER</sub>
+
+## About
+
+### I build things for the web.
+### Not just websites. Digital experiences.
+
+I'm **Ashiq Kakkat**, a Software Engineer from India specializing in full-stack development, custom e-commerce engineering and modern web experiences.
+
+My work sits at the intersection of engineering, design and business.
+
+```javascript
+const engineer = {
+  name: "Ashiq Kakkat",
+  location: "Kerala, India",
+  experience: "2+ years",
+
+  domains: [
+    "Full Stack Engineering",
+    "Shopify Development",
+    "Custom WordPress Development",
+    "AI Integrations"
+  ],
+
+  currentlyExploring: [
+    "Headless Commerce",
+    "AI-powered Applications",
+    "Scalable System Architecture"
+  ],
+
+  philosophy: "Build with purpose. Refine with passion.",
+  availableForWork: true
+};
+```
+
+---
+
+<sub>02 / THE TOOLKIT</sub>
+
+## Expertise
+
+<details open>
+<summary><b>01 — Frontend Engineering</b></summary>
+<br/>
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,js,html,css,tailwind,redux,vite&theme=dark" />
+
+Responsive interfaces, reusable component systems,
+performance optimization and immersive web experiences.
+
+</details>
+
+<details>
+<summary><b>02 — Backend & Database</b></summary>
+<br/>
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,graphql,postman&theme=dark" />
+
+REST APIs, GraphQL, database architecture,
+authentication and scalable backend services.
+
+</details>
+
+<details>
+<summary><b>03 — Shopify & E-commerce</b></summary>
+<br/>
+
+<img src="https://img.shields.io/badge/Shopify-17221B?style=for-the-badge&logo=shopify&logoColor=C5FA73"/>
+<img src="https://img.shields.io/badge/Liquid-17221B?style=for-the-badge&logo=shopify&logoColor=C5FA73"/>
+
+- Online Store 2.0 architecture
+- Custom Liquid theme development
+- Shopify CLI
+- Metafields and Metaobjects
+- Admin and Storefront APIs
+- Custom product configurations
+- App-independent storefront solutions
+- Payment integrations
+
+</details>
+
+<details>
+<summary><b>04 — WordPress Engineering</b></summary>
+<br/>
+
+<img src="https://skillicons.dev/icons?i=wordpress,php,mysql&theme=dark"/>
+
+Custom WordPress themes, dynamic content,
+custom post types and business websites.
+
+</details>
+
+<details>
+<summary><b>05 — AI & Developer Workflow</b></summary>
+<br/>
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,figma&theme=dark"/>
+
+LLM API integrations, workflow automation,
+AI-assisted development and rapid prototyping.
+
+</details>
+
+---
+
+<sub>03 / THE ARCHITECTURE</sub>
+
+## How I Build
+
+```mermaid
+flowchart LR
+    A[Digital Experience] --> B[Frontend]
+    B --> C[API Layer]
+    C --> D[Backend]
+    D --> E[(Database)]
+    C --> F[Commerce]
+    C --> G[AI Services]
+
+    classDef main fill:#C5FA73,color:#0D1513,stroke:#C5FA73;
+    classDef node fill:#17221B,color:#F1F5ED,stroke:#78964F;
+
+    class A main;
+    class B,C,D,E,F,G node;
+```
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AshiqKakkat&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
+
+`DESIGN` → `ENGINEER` → `OPTIMIZE` → `DEPLOY`
+
 </div>
 
 ---
 
-<h2 align="center">🤝 Let's Connect</h2>
+<sub>04 / THE PORTFOLIO</sub>
+
+## Selected Work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<sub>PROJECT 01 / E-COMMERCE</sub>
+
+### Thottathil Silks
+
+Custom Shopify storefront engineered using Liquid and modern frontend technologies.
+
+`Shopify` `Liquid` `Tailwind CSS`
+
+[Explore website ↗](https://thottathilsilks.com/)
+
+</td>
+<td width="50%" valign="top">
+
+<sub>PROJECT 02 / STOREFRONT</sub>
+
+### Zuboc
+
+Customized e-commerce experience with native storefront functionality and reduced app dependencies.
+
+`Shopify` `JavaScript` `Liquid`
+
+[Explore website ↗](https://zuboc.com/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<sub>PROJECT 03 / CUSTOM COMMERCE</sub>
+
+### Chamayam Textiles
+
+Specialized meter-based purchasing experience with fractional quantity selection.
+
+`Shopify` `Liquid` `JavaScript`
+
+[Explore website ↗](https://chamayamtextiles.com/)
+
+</td>
+<td width="50%" valign="top">
+
+<sub>PROJECT 04 / COMMERCE</sub>
+
+### Zircon Trading
+
+Customized Shopify storefront for an international business.
+
+`Shopify` `Liquid` `E-commerce`
+
+[Explore website ↗](https://zircontrading.ae/)
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
+
+<sub>PROJECT 05 / PERSONAL EXPERIENCE</sub>
+
+### Ashiq Kakkat — Developer Portfolio
+
+A personal digital space showcasing my engineering journey, technical capabilities and selected work.
+
+`React` `Tailwind CSS` `Framer Motion`
+
+[Explore portfolio ↗](https://ashiq-kakkat.vercel.app/)
+
+</td>
+</tr>
+</table>
+
+---
+
+<sub>05 / CURRENTLY BUILDING</sub>
+
+## Beyond the Code
+
+| Focus | Status |
+| :--- | :--- |
+| Full-stack application development | Active |
+| Custom Shopify solutions | Active |
+| AI-powered applications | Exploring |
+| Headless commerce | Exploring |
+| Open-source contributions | Open to collaboration |
+
+---
+
+<sub>06 / THE DIGITAL FOOTPRINT</sub>
+
+## Activity
 
 <div align="center">
-  <a href="https://linkedin.com/in/ashiq-kakkat" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.instagram.com/ashiq_kakkat/" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="instagram" />
-  </a>
-  <a href="https://my-portfolio-indol-nine-32.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-FF6B6B?style=for-the-badge&logo=globe&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="mailto:ashiqkkat01@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AshiqKakkat&bg_color=0D1513&color=C5FA73&line=C5FA73&point=F1F5ED&area=true&area_color=17221B&hide_border=true" alt="Contribution Graph"/>
+
+<br/>
+
+<details>
+<summary>Explore GitHub analytics</summary>
+
+<br/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AshiqKakkat&show_icons=true&bg_color=0D1513&title_color=C5FA73&text_color=F1F5ED&icon_color=C5FA73&hide_border=true" alt="GitHub Stats"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AshiqKakkat&layout=compact&bg_color=0D1513&title_color=C5FA73&text_color=F1F5ED&hide_border=true" alt="Languages"/>
+
+</details>
+
 </div>
 
 ---
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=00D9FF&style=flat-square" alt="Profile Views" />
-</div>
+<sub>07 / LET'S BUILD SOMETHING</sub>
+
+## Connect
 
 <div align="center">
-  <p><strong>⭐ If you like my work, don't forget to star my repositories!</strong></p>
-  <img src="https://media.giphy.com/media/W0RKtuEUeVslCrgo01/giphy.gif" width="50" height="50" alt="Celebrate" />
+
+# Have something interesting in mind?
+
+### Let's turn ideas into digital experiences.
+
+Open to software engineering opportunities,
+creative collaborations and meaningful projects.
+
+<br/>
+
+[![Email](https://img.shields.io/badge/SAY_HELLO-C5FA73?style=for-the-badge&logo=gmail&logoColor=0D1513)](mailto:ashiqkkat01@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-17221B?style=for-the-badge&logo=linkedin&logoColor=C5FA73)](https://linkedin.com/in/ashiq-kakkat)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-17221B?style=for-the-badge&logo=vercel&logoColor=C5FA73)](https://ashiq-kakkat.vercel.app/)
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=AshiqKakkat&color=17221B&style=flat-square&label=PROFILE+EXPLORERS"/>
+
+<br/><br/>
+
+**BUILT WITH INTENT. ENGINEERED FOR IMPACT.**
+
+<sub>DESIGNED & DEVELOPED BY ASHIQ KAKKAT</sub>
+
 </div>
