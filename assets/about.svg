@@ -1,0 +1,55 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#26352D" stroke-width=".5" fill="none"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="420" rx="16" fill="#0D1513"/>
+  <rect width="1200" height="420" rx="16" fill="url(#grid)" opacity=".5"/>
+
+  <g font-family="monospace" font-size="14" fill="#C5FA73" letter-spacing="3">
+    <text x="48" y="45">01 / THE HUMAN BEHIND THE CODE</text>
+    <text x="1152" y="45" text-anchor="end">IND / KERALA</text>
+  </g>
+
+  <path d="M48 68H1152" stroke="#334238"/>
+
+  <g font-family="Arial,sans-serif" font-weight="900" font-size="64" letter-spacing="-3">
+    <text x="45" y="151" fill="#F1F5ED">Curiosity drives me.</text>
+    <text x="45" y="219" fill="#C5FA73">Engineering defines me.</text>
+  </g>
+
+  <text x="48" y="255" font-family="monospace" font-size="15" fill="#AAB9AE">
+    Connecting technology, design and commerce.
+  </text>
+
+  <g fill="#17221B" stroke="#334238">
+    <rect x="48" y="282" width="352" height="84" rx="6"/>
+    <rect x="424" y="282" width="352" height="84" rx="6"/>
+    <rect x="800" y="282" width="352" height="84" rx="6"/>
+  </g>
+
+  <g font-family="Arial,sans-serif" font-size="38" font-weight="bold" fill="#C5FA73">
+    <text x="68" y="327">02+</text>
+    <text x="444" y="327">03</text>
+    <text x="820" y="327">∞</text>
+  </g>
+
+  <g font-family="monospace" font-size="12" fill="#AAB9AE">
+    <text x="68" y="349">YEARS OF EXPERIENCE</text>
+    <text x="444" y="349">CORE DISCIPLINES</text>
+    <text x="820" y="349">CURIOSITY</text>
+  </g>
+
+  <path d="M48 385H1152" stroke="#334238"/>
+
+  <text x="48" y="405" fill="#AAB9AE" font-family="monospace" font-size="11" letter-spacing="2">
+    THINK DEEPLY / BUILD SIMPLY / ITERATE CONSTANTLY
+  </text>
+
+  <circle cx="1146" cy="400" r="5" fill="#C5FA73">
+    <animate attributeName="opacity" values="1;.2;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+</svg>
