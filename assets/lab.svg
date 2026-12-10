@@ -1,0 +1,64 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="505" viewBox="0 0 1200 505">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#26352D" stroke-width=".6"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="505" rx="16" fill="#0D1513"/>
+  <rect width="1200" height="505" rx="16" fill="url(#grid)" opacity=".55"/>
+
+  <text x="48" y="42" fill="#C5FA73" font-family="monospace" font-size="16" letter-spacing="3">05 / THE EXPERIMENTAL SPACE</text>
+  <path d="M48 65H1152" stroke="#334238"/>
+
+  <text x="45" y="132" fill="#F1F5ED" font-family="Arial,sans-serif" font-size="62" font-weight="900">Always in <tspan fill="#C5FA73">progress.</tspan></text>
+
+  <g font-family="Arial,sans-serif">
+
+    <g transform="translate(48 166)">
+      <rect width="540" height="148" rx="8" fill="#17221B" stroke="#334238"/>
+      <text x="22" y="30" font-size="15" fill="#C5FA73">EXPERIMENT / 001</text>
+      <text x="22" y="69" font-size="29" font-weight="bold" fill="#F1F5ED">Intelligent Applications</text>
+      <text x="22" y="100" font-size="21" fill="#AAB9AE">LLMs / AI / API Integrations</text>
+      <circle cx="27" cy="126" r="5" fill="#C5FA73">
+        <animate attributeName="opacity" values="1;.2;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="43" y="132" font-family="monospace" font-size="15" fill="#C5FA73">EXPLORING</text>
+    </g>
+
+    <g transform="translate(612 166)">
+      <rect width="540" height="148" rx="8" fill="#17221B" stroke="#334238"/>
+      <text x="22" y="30" font-size="15" fill="#C5FA73">EXPERIMENT / 002</text>
+      <text x="22" y="69" font-size="29" font-weight="bold" fill="#F1F5ED">The Future of Commerce</text>
+      <text x="22" y="100" font-size="21" fill="#AAB9AE">Shopify / GraphQL / Headless</text>
+      <circle cx="27" cy="126" r="5" fill="#C5FA73">
+        <animate attributeName="opacity" values="1;.2;1" dur="2.5s" repeatCount="indefinite"/>
+      </circle>
+      <text x="43" y="132" font-family="monospace" font-size="15" fill="#C5FA73">EXPLORING</text>
+    </g>
+
+    <g transform="translate(48 334)">
+      <rect width="540" height="148" rx="8" fill="#17221B" stroke="#334238"/>
+      <text x="22" y="30" font-size="15" fill="#C5FA73">EXPERIMENT / 003</text>
+      <text x="22" y="69" font-size="29" font-weight="bold" fill="#F1F5ED">Digital Craftsmanship</text>
+      <text x="22" y="100" font-size="21" fill="#AAB9AE">React / Motion / Design Systems</text>
+      <circle cx="27" cy="126" r="5" fill="#C5FA73">
+        <animate attributeName="opacity" values="1;.2;1" dur="3s" repeatCount="indefinite"/>
+      </circle>
+      <text x="43" y="132" font-family="monospace" font-size="15" fill="#C5FA73">BUILDING</text>
+    </g>
+
+    <g transform="translate(612 334)">
+      <rect width="540" height="148" rx="8" fill="#17221B" stroke="#334238"/>
+      <text x="22" y="30" font-size="15" fill="#C5FA73">EXPERIMENT / 004</text>
+      <text x="22" y="69" font-size="29" font-weight="bold" fill="#F1F5ED">Workflow Intelligence</text>
+      <text x="22" y="100" font-size="21" fill="#AAB9AE">Automation / Webhooks / APIs</text>
+      <circle cx="27" cy="126" r="5" fill="#C5FA73">
+        <animate attributeName="opacity" values="1;.2;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="43" y="132" font-family="monospace" font-size="15" fill="#C5FA73">BUILDING</text>
+    </g>
+
+  </g>
+</svg>
